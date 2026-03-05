@@ -24,3 +24,4 @@ plugins: [react(), tailwindcss()],
   };
 });
 
+
